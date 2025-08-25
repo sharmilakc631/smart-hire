@@ -1,0 +1,14 @@
+Hello,
+
+I noticed your posting for {role}. I have strong OPT candidates available who can start immediately.
+
+- Experience aligned with {title}
+- Flexible to interview quickly
+- Competitive C2C rate starting at ${rate_min}/hr
+
+Would you be open to a quick call today?
+
+Thanks,
+Your Name
+Your Company
+Your Phone

@@ -1,0 +1,56 @@
+# Example config for sources and role filters
+
+roles:
+  # Keywords per role category to help classification
+  business_analyst:
+    - business analyst
+    - ba
+    - bsa
+  project_manager:
+    - project manager
+    - pm
+  python_developer:
+    - python developer
+    - django
+    - flask
+  java_developer:
+    - java developer
+    - spring
+    - microservices
+  data_scientist:
+    - data scientist
+    - data science
+    - machine learning
+  ai_ml_engineer:
+    - ai engineer
+    - ml engineer
+    - machine learning engineer
+
+sources:
+  rss:
+    - url: https://stackoverflow.com/jobs/feed?sort=p
+      enabled: false
+    - url: https://weworkremotely.com/categories/remote-programming-jobs.rss
+      enabled: false
+  google_groups:
+    - url: https://groups.google.com/g/c2c-requirements
+      enabled: false
+    - url: https://groups.google.com/g/c2c-hiring
+      enabled: false
+  imap:
+    host: imap.example.com
+    port: 993
+    ssl: true
+    username_env: IMAP_USERNAME
+    password_env: IMAP_PASSWORD
+    mailbox: INBOX
+    # IMAP search query will be constrained by --since-hours at runtime
+
+# Optional domain/company filters (case-insensitive substrings)
+filters:
+  include:
+    - c2c
+    - w2
+  exclude:
+    - unpaid
+    - intern

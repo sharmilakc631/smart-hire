@@ -1,0 +1,16 @@
+roles: {}
+
+sources:
+  rss: []
+  google_groups: []
+  imap:
+    host: ""
+    port: 993
+    ssl: true
+    username_env: IMAP_USERNAME
+    password_env: IMAP_PASSWORD
+    mailbox: INBOX
+
+filters:
+  include: []
+  exclude: []
